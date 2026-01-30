@@ -1,0 +1,124 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Producto 1",
+      "description": "Descripci車n del producto 1",
+      "price": 13.5,
+      "state": true,
+      "createdAt": "2025-12-01T10:00:00.000Z",
+      "updatedAt": "2025-12-15T10:00:00.000Z",
+      "category": "General"
+    },
+    {
+      "id": 2,
+      "name": "Producto 2",
+      "description": "Descripci車n del producto 2",
+      "price": 17.0,
+      "state": true,
+      "createdAt": "2025-12-01T10:00:00.000Z",
+      "updatedAt": "2025-12-15T10:00:00.000Z",
+      "category": "General"
+    },
+    {
+      "id": 3,
+      "name": "Producto 3",
+      "description": "Descripci車n del producto 3",
+      "price": 20.5,
+      "state": true,
+      "createdAt": "2025-12-01T10:00:00.000Z",
+      "updatedAt": "2025-12-15T10:00:00.000Z",
+      "category": "General"
+    },
+    {
+      "id": 4,
+      "name": "Producto 4",
+      "description": "Descripci車n del producto 4",
+      "price": 24.0,
+      "state": false,
+      "createdAt": "2025-12-01T10:00:00.000Z",
+      "updatedAt": "2025-12-15T10:00:00.000Z",
+      "category": "General"
+    },
+    {
+      "id": 5,
+      "name": "Producto 5",
+      "description": "Descripci車n del producto 5",
+      "price": 27.5,
+      "state": true,
+      "createdAt": "2025-12-01T10:00:00.000Z",
+      "updatedAt": "2025-12-15T10:00:00.000Z",
+      "category": "General"
+    },
+    {
+      "id": 6,
+      "name": "Producto 6",
+      "description": "Descripci車n del producto 6",
+      "price": 31.0,
+      "state": true,
+      "createdAt": "2025-12-01T10:00:00.000Z",
+      "updatedAt": "2025-12-15T10:00:00.000Z",
+      "category": "General"
+    },
+    {
+      "id": 7,
+      "name": "Producto 7",
+      "description": "Descripci車n del producto 7",
+      "price": 34.5,
+      "state": true,
+      "createdAt": "2025-12-01T10:00:00.000Z",
+      "updatedAt": "2025-12-15T10:00:00.000Z",
+      "category": "General"
+    },
+    {
+      "id": 8,
+      "name": "Producto 8",
+      "description": "Descripci車n del producto 8",
+      "price": 38.0,
+      "state": false,
+      "createdAt": "2025-12-01T10:00:00.000Z",
+      "updatedAt": "2025-12-15T10:00:00.000Z",
+      "category": "General"
+    },
+    {
+      "id": 9,
+      "name": "Producto 9",
+      "description": "Descripci車n del producto 9",
+      "price": 41.5,
+      "state": true,
+      "createdAt": "2025-12-01T10:00:00.000Z",
+      "updatedAt": "2025-12-15T10:00:00.000Z",
+      "category": "General"
+    },
+    {
+      "id": 10,
+      "name": "Producto 10",
+      "description": "Descripci車n del producto 10",
+      "price": 45.0,
+      "state": true,
+      "createdAt": "2025-12-01T10:00:00.000Z",
+      "updatedAt": "2025-12-15T10:00:00.000Z",
+      "category": "General"
+    },
+    {
+      "id": 11,
+      "name": "Producto 11",
+      "description": "Descripci車n del producto 11",
+      "price": 48.5,
+      "state": true,
+      "createdAt": "2025-12-01T10:00:00.000Z",
+      "updatedAt": "2025-12-15T10:00:00.000Z",
+      "category": "General"
+    },
+    {
+      "id": 12,
+      "name": "Producto 12",
+      "description": "Descripci車n del producto 12",
+      "price": 52.0,
+      "state": false,
+      "createdAt": "2025-12-01T10:00:00.000Z",
+      "updatedAt": "2025-12-15T10:00:00.000Z",
+      "category": "General"
+    }
+  ]
+}

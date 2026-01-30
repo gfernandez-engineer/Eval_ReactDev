@@ -1,0 +1,61 @@
+services:
+  # ---------- Mock API ----------
+  mock-api:
+    build:
+      context: ../mock-api
+    container_name: mock-api
+    ports:
+      - "3010:3001"
+    command:
+      - "json-server"
+      - "--host"
+      - "0.0.0.0"
+      - "--watch"
+      - "/data/products.json"
+      - "--routes"
+      - "/data/routes.json"
+      - "--port"
+      - "3001"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:3001/products"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # ---------- SSE Server ----------
+  sse-server:
+    image: node:18-alpine
+    container_name: sse-server
+    working_dir: /app
+    command: ["node", "app.js"]
+    ports:
+      - "3002:3002"
+    volumes:
+      - ../sse-server:/app:ro
+    environment:
+      - PORT=3002
+      - EMIT_INTERVAL_MS=3000
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:3002/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # ---------- Frontend ----------
+  frontend:
+    profiles: ["frontend"]
+    build:
+      context: ../frontend
+      dockerfile: Dockerfile
+      args:
+        VITE_API_URL: ${VITE_API_URL}
+        VITE_SSE_URL: ${VITE_SSE_URL}
+    container_name: frontend
+    environment:
+      - VITE_API_URL=${VITE_API_URL}
+      - VITE_SSE_URL=${VITE_SSE_URL}
+    ports:
+      - "8080:80"
+    depends_on:
+      - mock-api
+      - sse-server

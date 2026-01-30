@@ -1,0 +1,92 @@
+{
+  "info": {
+    "name": "Gestión de Productos — Evaluación Frontend",
+    "_postman_id": "d3a1f7f8-1234-4bcd-9aef-000000000001",
+    "description": "Colección de endpoints para JSON Server de la evaluación (Gestión de Productos).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "GET /api/products",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{base_url}}/api/products",
+          "host": ["{{base_url}}"],
+          "path": ["api", "products"]
+        }
+      }
+    },
+    {
+      "name": "POST /api/products",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\": \"Nuevo producto\", \"description\": \"Descripción del producto\", \"price\": 99.9, \"state\": true}"
+        },
+        "url": {
+          "raw": "{{base_url}}/api/products",
+          "host": ["{{base_url}}"],
+          "path": ["api", "products"]
+        }
+      }
+    },
+    {
+      "name": "GET /api/products/:id",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{base_url}}/api/products/:id",
+          "host": ["{{base_url}}"],
+          "path": ["api", "products", ":id"]
+        }
+      }
+    },
+    {
+      "name": "PUT /api/products/:id",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\": \"Producto editado\", \"description\": \"Actualizado\", \"price\": 88.5, \"state\": true}"
+        },
+        "url": {
+          "raw": "{{base_url}}/api/products/:id",
+          "host": ["{{base_url}}"],
+          "path": ["api", "products", ":id"]
+        }
+      }
+    },
+    {
+      "name": "DELETE /api/products/:id",
+      "request": {
+        "method": "DELETE",
+        "url": {
+          "raw": "{{base_url}}/api/products/:id",
+          "host": ["{{base_url}}"],
+          "path": ["api", "products", ":id"]
+        }
+      }
+    },
+    {
+      "name": "GET /sp-active-products",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{base_url}}/sp-active-products",
+          "host": ["{{base_url}}"],
+          "path": ["sp-active-products"]
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:3010"
+    }
+  ]
+}
